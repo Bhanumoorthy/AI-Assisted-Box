@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Box recommendation</title></head>
+<body>
+  <h1>Box recommendation for {{ order }}</h1>
+  {% if box %}
+    <p>Recommended box: <strong>{{ box.name }}</strong></p>
+    <p>Cost: {{ box.cost }}</p>
+  {% else %}
+    <p>No suitable box was found for this order.</p>
+  {% endif %}
+</body>
+</html>
